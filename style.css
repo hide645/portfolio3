@@ -1,0 +1,165 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+header{
+  background: black;/*背景は黒*/
+  color: white;/*フォントは白*/
+  text-align: center;/*文字は中央揃え*/
+  padding: 20px;
+}
+header h1{
+  font-size: 40px;
+  letter-spacing: 4px;
+  padding-bottom: 10px;
+}
+header nav ul{
+  display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+}
+header nav ul li a{
+  color: white;
+  text-decoration: none;
+
+}
+/**************************************************/
+
+                    /*#hero*/
+
+/**************************************************/
+
+#hero{
+
+}
+
+#hero figure img{
+  width: 100%;
+}
+
+#about{
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#about h2{
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+#menu{
+  background: black;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+}
+
+#menu h2{
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+#menu table{
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+#menu table td{
+  padding: 10px;
+
+}
+
+#access{
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#access h2{
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+#access iframe{
+  width: 100%;
+  max-width: 600px;
+  height: 450px;
+  padding: 30px;
+}
+
+#contact{
+  background: black;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+}
+
+#contact h2{
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+#contact form label{
+  display: block;
+}
+
+#contact form input{
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+}
+
+#contact form textarea{
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+}
+
+#contact input[type="submit"]{
+  width: 300px;
+  background: #eee;
+}
+
+aside{
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+aside h2{
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+aside figure {
+  padding: 20px;
+}
+
+aside figure img{
+  width: 200px;
+}
+
+aside .button{
+  padding: 20px 100px;
+  background: black;
+  text-decoration: none;
+  color: white;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+aside .button:hover{
+  opacity: 0.8;
+}
+
+footer{
+  padding: 10px;
+  text-align: center;
+  background: black;
+  color: white;
+}
+
+
